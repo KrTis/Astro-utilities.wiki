@@ -10,7 +10,7 @@ In the current version, data can be loaded from an ASCII file. In the future, js
 
 ![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/input.png)
 
-We have included mock [https://github.com/KrTis/Astro-utilities/blob/master/wiki/sample.dat](data)and [https://github.com/KrTis/Astro-utilities/blob/master/wiki/test_limit.dat](limits) in the "wiki" folder.
+We have included mock [https://github.com/KrTis/Astro-utilities/blob/master/wiki/sample.dat](data) and [https://github.com/KrTis/Astro-utilities/blob/master/wiki/test_limit.dat](limits) in the "wiki" folder.
 After the file has been opened, upper and lower limits to the data can be easily set. Also, deleting a column's name deletes it from the output plots as well. Column names can also be written in latex with dollar signs `$..$`. Also, one can set an offset (e.g. to remove the MCMC burn-in phase).
 
 ![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/start-screen.png)
