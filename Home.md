@@ -21,7 +21,7 @@ Limits can be saved or inserted from the file-menu. They are written in a file o
 ![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/limits.png)
 
 ### Properties
-Plot properties can be set by clicking on the "Properties" in the File menu.
+Plot properties can be set by editing items in the "Properties" frame.
 
 ![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/properties.png)
 
