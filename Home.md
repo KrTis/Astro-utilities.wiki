@@ -21,9 +21,8 @@ Limits can be saved or inserted from the file-menu. They are written in a file o
 ![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/limits.png)
 
 ### Properties
-Plot properties can be set by editing items in the "Properties" frame.
+Plot properties can be set by editing items in the "Plotting Options" frame.
 
-![](https://github.com/KrTis/Astro-utilities/blob/master/wiki/properties.png)
 
 ## Running and output
 Before running a program, output folder can be chosen from the file menu (default folder is named "results"). Analysis can be run by clicking "Run" in the main menu. The resulting folder is filled with Histograms.png and various 2D slices (black line: 1 sigma, gray line: 2 sigma) of the data. Also an image with fit outputs is produced, along with results tabulated in a tex file.
